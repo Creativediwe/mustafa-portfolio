@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" style="background:#F4F3EF">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
+<title>Corda Arena — Mustafa Alkeissy</title>
+<meta name="description" content="Corda Arena, skybox interiors in Hasselt, Belgium. Zoning, furniture layout, 3D blockouts and renderings for two box sizes, done during an internship at EFG European Furniture Group.">
+<meta property="og:title" content="Corda Arena — Skybox interiors">
+<meta property="og:description" content="Corda Arena, skybox interiors in Hasselt, Belgium. Zoning, furniture layout, 3D blockouts and renderings for two box sizes, done during an internship at EFG European Furniture Group.">
+<meta property="og:image" content="https://www.mustafaalkeissy.se/images/corda-hero.jpg">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.mustafaalkeissy.se/corda.html">
+<meta property="og:url" content="https://www.mustafaalkeissy.se/corda.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:only light;--paper:#F4F3EF;--ink:#141311;--muted:#8B877E;--line:#E2DFD8;--a:#7A2E2A;--ease:cubic-bezier(.22,1,.36,1)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#F4F3EF!important}
+body{font-family:"PP Neue Montreal","Schibsted Grotesk",Helvetica,Arial,sans-serif;color:var(--ink);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.pad{padding-left:clamp(16px,3vw,40px);padding-right:clamp(16px,3vw,40px)}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px clamp(16px,3vw,40px);font-size:.88rem;font-weight:500;mix-blend-mode:difference;color:#fff}
+nav a{color:#fff}
+.nav-r{display:flex;gap:1.5rem}
+.label{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500}
+
+.hero{position:relative;height:100svh;overflow:hidden}
+.hero .media{position:absolute;inset:0}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.06)}}
+.hero .txt{position:absolute;left:clamp(16px,3vw,40px);right:clamp(16px,3vw,40px);bottom:clamp(20px,4vh,40px);color:#fff}
+.hero .ey{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin-bottom:.6rem}
+.hero h1{font-size:clamp(3rem,12vw,8rem);font-weight:500;letter-spacing:-0.04em;line-height:.95}
+.hero .q{font-size:clamp(1rem,2.4vw,1.4rem);margin-top:.8rem;max-width:24em;opacity:.9}
+
+.back{display:inline-flex;gap:.5rem;padding:110px 0 0;font-size:.9rem;font-weight:500}
+.back u{text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px}
+
+.intro{padding:clamp(48px,8vh,90px) clamp(16px,3vw,40px) clamp(32px,5vh,56px)}
+.intro .lede{font-size:clamp(1.5rem,4vw,2.6rem);font-weight:500;letter-spacing:-0.03em;line-height:1.15;max-width:20em}
+.intro .lede span{color:var(--muted)}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.4rem;margin-top:clamp(32px,5vh,56px);padding-top:1.5rem;border-top:1px solid var(--ink)}
+.meta b{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:.35rem}
+
+section{padding:clamp(48px,8vh,90px) 0}
+.sec-h{padding:0 clamp(16px,3vw,40px);margin-bottom:clamp(28px,4vh,48px)}
+.sec-h h2{font-size:clamp(1.6rem,4vw,2.6rem);font-weight:500;letter-spacing:-0.03em;margin-top:.6rem;max-width:16em}
+.sec-h p{max-width:34em;color:#33312C;margin-top:1rem}
+
+.full{position:relative;margin:0 clamp(10px,1.2vw,16px);aspect-ratio:4/5;overflow:hidden;background:#EDEAE3}
+@media(min-width:760px){.full{aspect-ratio:21/10}}
+.grid2{display:grid;gap:clamp(10px,1.2vw,16px);padding:0 clamp(10px,1.2vw,16px)}
+@media(min-width:760px){.grid2{grid-template-columns:1fr 1fr}}
+.tile{position:relative;aspect-ratio:4/5;overflow:hidden;background:#EDEAE3}
+.grid3{display:grid;gap:clamp(10px,1.2vw,16px);padding:0 clamp(10px,1.2vw,16px)}
+@media(min-width:640px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.tile img,.full img,.full video{width:100%;height:100%;object-fit:cover;display:block}
+
+.data{padding:clamp(48px,8vh,90px) clamp(16px,3vw,40px);border-top:1px solid var(--ink)}
+.data .row{display:grid;gap:clamp(20px,4vw,48px)}
+@media(min-width:760px){.data .row{grid-template-columns:repeat(3,1fr)}}
+.stat b{display:block;font-size:clamp(2.4rem,6vw,4rem);font-weight:500;letter-spacing:-0.03em;line-height:1;color:var(--a)}
+.stat span{display:block;margin-top:.6rem;color:#33312C;font-size:.95rem;max-width:18em}
+
+.princ{padding:clamp(48px,8vh,90px) clamp(16px,3vw,40px)}
+.princ ol{list-style:none;margin-top:1.5rem;max-width:36em}
+.princ li{display:flex;gap:1rem;align-items:baseline;padding:1rem 0;border-top:1px solid var(--line);font-size:clamp(1.1rem,2.4vw,1.5rem)}
+.princ li:last-child{border-bottom:1px solid var(--line)}
+.princ .n{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.9rem;min-width:2ch}
+
+.refl{padding:clamp(48px,8vh,90px) clamp(16px,3vw,40px);border-top:1px solid var(--ink)}
+.refl p{font-size:clamp(1.3rem,3vw,2rem);font-weight:500;letter-spacing:-0.02em;line-height:1.25;max-width:22em}
+.refl p+p{margin-top:1.4rem}
+.refl p span{color:var(--muted)}
+
+.next{padding:clamp(56px,9vh,110px) clamp(16px,3vw,40px);border-top:1px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:1rem}
+.next a{font-size:clamp(1.8rem,6vw,3.5rem);font-weight:500;letter-spacing:-0.03em;border-bottom:2px solid var(--ink)}
+
+.r{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.r.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.r{opacity:1;transform:none;transition:none}.hero img{animation:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Mustafa Alkeissy</a>
+  <div class="nav-r"><a href="index.html#work">Work</a><a href="about.html">About</a><a href="mailto:mustafa.alkeissy@gmail.com">Contact</a></div>
+</nav>
+
+<header class="hero">
+  <div class="media"><img src="images/corda-hero.jpg" alt="Skybox interior at Corda Arena with view over the arena"></div>
+  <div class="txt">
+    <div class="ey">Skybox interiors, Hasselt, Belgium</div>
+    <h1>Corda Arena</h1>
+  </div>
+</header>
+
+<div class="pad"><a class="back" href="index.html#work"><span>←</span><u>Back to work</u></a></div>
+
+<section class="intro">
+  <p class="lede r">Two skybox sizes at an arena in Belgium, 6 × 6 m and 8 × 6 m. <span>Furnished with EFG products and designed to be repeated across the building.</span></p>
+  <div class="meta">
+    <div class="r"><b>Project</b>During my internship at EFG European Furniture Group</div>
+    <div class="r"><b>Role</b>Zoning, furniture layout, 3D blockouts and renderings, delivered as a quotation to the client</div>
+    <div class="r"><b>Duration</b>Spring 2026</div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-h">
+    <h2 class="r">A short brief</h2>
+    <p class="r">The brief was short. Capacity, box dimensions, and the kind of use they expected. That was most of it.</p>
+    <p class="r">So I started with zoning. Each box had to take about 25 people and work for three different things at once: meetings, something more social, and somewhere to sit down away from the noise. The layout came out of that rather than out of a style.</p>
+    <p class="r">Then furniture placement, using EFG's own range, and 3D blockouts to check that the circulation worked before anything was rendered.</p>
+  </div>
+  <div class="full r" style="aspect-ratio:auto;background:#E6E6E4"><img style="height:auto" src="images/corda-zoning.jpg" alt="Zoning plans for the 6 x 6 m and 8 x 6 m boxes, with meeting, social and lounge zones"></div>
+  <div class="grid2" style="margin-top:clamp(10px,1.2vw,16px)">
+    <div class="tile r" style="aspect-ratio:16/9"><img src="images/corda-blockout-1.jpg" alt="3D blockout of a skybox with meeting table and lounge seating"></div>
+    <div class="tile r" style="aspect-ratio:16/9"><img src="images/corda-blockout-2.jpg" alt="3D blockout of a skybox from the lounge corner"></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-h">
+    <h2 class="r">Renderings</h2>
+    <p class="r">V-Ray for the main images, and AI rendering to explore variations quickly before committing. The output went to the client as part of a quotation, so the images had to be accurate about what was being offered, not just attractive.</p>
+  </div>
+  <div class="grid2">
+    <div class="tile r" style="aspect-ratio:16/9"><img src="images/corda-vray-1.jpg" alt="V-Ray rendering of a skybox with bar table and lounge chairs"></div>
+    <div class="tile r" style="aspect-ratio:16/9"><img src="images/corda-vray-2.jpg" alt="V-Ray rendering of a skybox with round table and sofa"></div>
+  </div>
+  <div class="full r" style="aspect-ratio:auto;margin-top:clamp(10px,1.2vw,16px)"><img style="height:auto" src="images/corda-ai.jpg" alt="AI rendering variations of the skybox interiors"></div>
+</section>
+
+<section>
+  <div class="sec-h">
+    <h2 class="r">What I learned</h2>
+    <p class="r">How much depends on getting the right information out of a client at the start. A short brief isn't a problem as long as you ask the right things before you begin. Everything I didn't ask, I ended up guessing, and guessing costs time further down.</p>
+  </div>
+</section>
+
+<section>
+  <div class="sec-h">
+    <h2 class="r">Where it ended up</h2>
+    <p class="r">I don't know whether the boxes were built. My internship finished before the decision came back.</p>
+  </div>
+</section>
+
+<div class="next">
+  <span class="label">Next</span>
+  <a href="hold.html">HOLD →</a>
+</div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.r').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="only light">
 <title>Mustafa Alkeissy — Product Developer</title>
-<meta name="description" content="Portfolio of Mustafa Alkeissy, product developer and furniture designer in Sweden. Three projects from concept to manufacturable product: Kiaro, RØN and HOLD.">
+<meta name="description" content="Portfolio of Mustafa Alkeissy, product developer in Stockholm. Mechanics, manufacturing drawings and prototypes: HOLD, RØN, Kiaro and Corda Arena.">
 <meta property="og:title" content="Mustafa Alkeissy — Product Developer">
-<meta property="og:description" content="Product development portfolio: Kiaro, RØN and HOLD — from concept to manufacturable product.">
+<meta property="og:description" content="Product development portfolio: HOLD, RØN, Kiaro and Corda Arena.">
 <meta property="og:image" content="https://www.mustafaalkeissy.se/images/ron-banner.jpg">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://www.mustafaalkeissy.se/">
@@ -101,10 +101,14 @@ nav a{color:#fff}
 /* ---------- other work ---------- */
 .other{padding:clamp(64px,10vh,120px) clamp(16px,3vw,40px) 0}
 .ogrid{display:grid;gap:clamp(14px,1.6vw,20px);margin-top:1.4rem}
-@media(min-width:760px){.ogrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:760px){.ogrid{grid-template-columns:repeat(3,1fr)}}
 .otile{position:relative;aspect-ratio:16/9;overflow:hidden;background:#E6E2D9}
 .otile img{width:100%;height:100%;object-fit:cover;display:block}
 .ocap{display:block;margin-top:.55rem;font-size:.8rem;color:var(--muted);max-width:34em}
+.ocap b{display:block;color:var(--ink);font-weight:500;font-size:.9rem;margin-bottom:.15rem}
+.ogrid .otile img{transition:transform 1s var(--ease)}
+.ogrid a:hover .otile img{transform:scale(1.04)}
+.sel{padding-top:0;margin-bottom:1rem}
 
 /* ---------- about + footer ---------- */
 .about{padding:clamp(64px,10vh,120px) clamp(16px,3vw,40px);display:grid;gap:2rem}
@@ -117,7 +121,7 @@ nav a{color:#fff}
 footer{padding:clamp(64px,10vh,120px) clamp(16px,3vw,40px) 28px}
 .big-mail{
   display:block;font-size:clamp(1.6rem,7vw,5rem);font-weight:500;letter-spacing:-0.04em;line-height:1;
-  margin-top:.8rem;word-break:break-all;transition:color .3s;
+  margin-top:.8rem;word-break:normal;overflow-wrap:anywhere;transition:color .3s;
 }
 .big-mail:hover{color:var(--muted)}
 .foot-row{display:flex;flex-wrap:wrap;gap:.6rem 2.5rem;justify-content:space-between;margin-top:clamp(40px,7vh,72px);font-size:.8rem;color:var(--muted)}
@@ -135,11 +139,11 @@ footer{padding:clamp(64px,10vh,120px) clamp(16px,3vw,40px) 28px}
   <div class="nav-r">
     <a href="#work">Work</a>
     <a href="about.html">About</a>
-    <a href="mailto:Mustafa.alkeissy@gmail.com">Contact</a>
+    <a href="mailto:mustafa.alkeissy@gmail.com">Contact</a>
   </div>
 </nav>
 
-<!-- HERO: fullskärmsvideo, text direkt på median -->
+<!-- HERO -->
 <header class="hero" id="top">
   <div class="media">
     <div class="canvas"></div>
@@ -148,38 +152,35 @@ footer{padding:clamp(64px,10vh,120px) clamp(16px,3vw,40px) 28px}
     </video>
   </div>
   <div class="txt">
-    <h1 class="r in">Designer / Product developer</h1>
-    <span class="sub">Jönköping / Stockholm</span>
+    <h1 class="r in">Product developer</h1>
+    <span class="sub">Stockholm</span>
   </div>
 </header>
 
-<!-- En mening. Sen bilder. -->
 <section class="intro">
-  <p class="r">Product developer and furniture designer working with prototypes and manufacturable design. <span>I teach CAD and Visualisation in the Product Development programme at Jönköping University.</span></p>
+  <p class="r">I work with mechanics, and lately with electronics as well. Most of what I do is the part between an idea and something a factory can actually make: CAD, drawings, tolerances, suppliers and cost. <span>This autumn I also teach CAD and visualisation on the product development programme at Jönköping University.</span></p>
 </section>
 
-<!-- WORK: bildgrid, caption på bilden -->
+<!-- SELECTED WORK -->
+<div class="pad sel"><span class="label">Selected work</span></div>
 <main class="grid" id="work">
-  <a class="tile full nocrop r" href="kiaro.html">
-    <img class="canvas" src="images/kiaro-thumb.jpg" alt="Kiaro salad bowl in Arboblend biocomposite">
-    <span class="cap">Kiaro<small>Biocomposite kitchenware · Yellon AB · 2026</small></span>
+  <a class="tile half nocrop r" href="hold.html">
+    <img class="canvas" src="images/hold.jpg" alt="HOLD mechanical door holder, render">
+    <span class="cap">HOLD<small>Mechanical door holder</small></span>
   </a>
   <a class="tile half nocrop r" href="ron.html">
-    <picture><source media="(min-width:760px)" srcset="images/ron-tile.jpg"><img class="canvas" src="images/ron-banner.jpg" alt="RØN lounge chair in ash, steel and bouclé"></picture>
-    <span class="cap">RØN<small>Lounge chair · steel &amp; bouclé</small></span>
-  </a>
-  <a class="tile half nocrop r" href="hold.html">
-    <img class="canvas" src="images/hold.jpg" alt="HOLD mechanical door stop in machined metal">
-    <span class="cap">HOLD<small>Mechanical door holder</small></span>
+    <picture><source media="(min-width:760px)" srcset="images/ron-tile.jpg"><img class="canvas" src="images/ron-banner.jpg" alt="RØN lounge chair in steel, ash and bouclé"></picture>
+    <span class="cap">RØN<small>Lounge chair in steel, ash and bouclé</small></span>
   </a>
 </main>
 
-<!-- OTHER WORK -->
+<!-- MORE -->
 <section class="other">
-  <span class="label">Other work</span>
+  <span class="label">More</span>
   <div class="ogrid">
-    <div class="r"><div class="otile"><img src="images/eira.jpg" alt="EIRA coffee table in solid oak"></div><span class="ocap">EIRA. Coffee table in solid oak. Submitted to Bolia Design Awards 2025.</span></div>
-    <div class="r"><div class="otile"><img src="images/modig.jpg" alt="MODIG chair concept, moulded plywood on steel tube frame"></div><span class="ocap">MODIG. Dining and lounge chair concept in moulded plywood and steel. CAD and KeyShot.</span></div>
+    <a class="r" href="kiaro.html"><div class="otile"><img src="images/kiaro-thumb.jpg" alt="Kiaro salad bowl in Arboblend biocomposite"></div><span class="ocap"><b>Kiaro</b>Biocomposite kitchenware, with Yellon AB</span></a>
+    <a class="r" href="corda.html"><div class="otile"><img src="images/corda-hero.jpg" alt="Skybox interior at Corda Arena"></div><span class="ocap"><b>Corda Arena</b>Skybox interiors, Hasselt, Belgium</span></a>
+    <div class="r"><div class="otile"><img src="images/eira.jpg" alt="EIRA coffee table in solid oak"></div><span class="ocap"><b>EIRA</b>Coffee table in solid oak with offset dual-plane geometry. I made it to enter the Bolia Design Awards 2025. It didn't reach the final.</span></div>
   </div>
 </section>
 
@@ -187,18 +188,16 @@ footer{padding:clamp(64px,10vh,120px) clamp(16px,3vw,40px) 28px}
 <section class="about" id="about">
   <span class="label">About</span>
   <div>
-    <p class="r">Product developer and furniture designer, newly graduated from Jönköping University, where I now teach CAD. I came to design the long way, with five years running my own practice, listening to people for a living, before I started building for them.</p>
-    <p class="r">The work you see here follows one rule: understand who it's for, then build it properly.</p>
+    <p class="r">I came to product development late. I was a service technician, then ran a workshop, then spent five years running my own practice before I went back and studied. I'd been building things and taking them apart since I was a kid and I'd never done anything with it.</p>
     <a class="more r" href="about.html">More about me →</a>
   </div>
 </section>
-
 <!-- CONTACT -->
 <footer>
   <span class="label">Say hello</span>
-  <a class="big-mail r" href="mailto:Mustafa.alkeissy@gmail.com">Mustafa.alkeissy<br>@gmail.com</a>
+  <a class="big-mail r" href="mailto:mustafa.alkeissy@gmail.com">mustafa.alkeissy<wbr>@gmail.com</a>
   <div class="foot-row">
-    <span>Jönköping / Stockholm, Sweden</span>
+    <span>Stockholm, Sweden</span>
     <a href="https://www.linkedin.com/in/mustafaalkeissy/" target="_blank" rel="noopener">LinkedIn</a>
     <span>© 2026 Mustafa Alkeissy</span>
   </div>

@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="only light">
 <title>HOLD — Mustafa Alkeissy</title>
-<meta name="description" content="HOLD — portable mechanical door holder with a spring-loaded snap-lock. From three concepts to a working 3D-printed prototype in three weeks.">
+<meta name="description" content="HOLD, a mechanical door holder that clamps onto the door instead of lying on the floor. Snap-lock, spring arm and a 3D-printed prototype, made in three weeks.">
 <meta property="og:title" content="HOLD — Mechanical door holder">
-<meta property="og:description" content="HOLD — portable mechanical door holder with a spring-loaded snap-lock. From three concepts to a working 3D-printed prototype in three weeks.">
+<meta property="og:description" content="HOLD, a mechanical door holder that clamps onto the door instead of lying on the floor. Snap-lock, spring arm and a 3D-printed prototype, made in three weeks.">
 <meta property="og:image" content="https://www.mustafaalkeissy.se/images/hold.jpg">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://www.mustafaalkeissy.se/hold.html">
@@ -90,44 +90,33 @@ section{padding:clamp(48px,8vh,90px) 0}
 
 <nav>
   <a href="index.html">Mustafa Alkeissy</a>
-  <div class="nav-r"><a href="index.html#work">Work</a><a href="about.html">About</a><a href="mailto:Mustafa.alkeissy@gmail.com">Contact</a></div>
+  <div class="nav-r"><a href="index.html#work">Work</a><a href="about.html">About</a><a href="mailto:mustafa.alkeissy@gmail.com">Contact</a></div>
 </nav>
 
 <header class="hero">
-  <div class="media"><img src="images/hold.jpg" alt="HOLD mechanical door holder, machined metal render"></div>
+  <div class="media"><img src="images/hold.jpg" alt="HOLD mechanical door holder, render"></div>
   <div class="txt">
-    <div class="ey">Mechanical door holder · Independent project</div>
+    <div class="ey">Mechanical door holder</div>
     <h1>HOLD</h1>
-    <p class="q">Holds the door. Leaves no mark.</p>
   </div>
 </header>
 
 <div class="pad"><a class="back" href="index.html#work"><span>←</span><u>Back to work</u></a></div>
 
 <section class="intro">
-  <p class="lede r">A portable door holder with a spring-loaded snap-lock in a compact housing. <span>It clamps onto the door, holds it open on plain friction, and comes off without leaving a trace.</span></p>
+  <p class="lede r">Door stops are usually wedges. <span>They get lost, and when one is lying there on the floor it just looks like junk. I wanted one that clamps onto the door instead, so it stays where the door is.</span></p>
   <div class="meta">
-    <div class="r"><b>Project</b>Independent project · Product development</div>
-    <div class="r"><b>Role</b>Everything. Concept, mechanism, CAD, prototyping and testing.</div>
+    <div class="r"><b>Project</b>Product development course at Högskolan i Gävle</div>
+    <div class="r"><b>Role</b>Concept, mechanism, CAD, prototyping, testing</div>
     <div class="r"><b>Duration</b>Three weeks</div>
-    <div class="r"><b>Status</b>Working prototype, 3D-printed and tested on a real door</div>
+    <div class="r"><b>Status</b>3D-printed prototype, still in use</div>
   </div>
 </section>
 
 <section>
   <div class="sec-h">
-    <div class="label">The challenge</div>
-    <h2 class="r">Hold a door still, without touching a screwdriver.</h2>
-    <p class="r">The whole problem is force without damage. HOLD had to clamp onto a door with no drilling and no permanent mounting, keep a consistent grip through repeated use and dynamic loads like wind, and stay planted on the floor. That meant the spring-loaded arm had to press down hard enough for friction to do the holding, while the snap-lock gave the arm fixed positions without piling on mechanical complexity.</p>
-  </div>
-  <div class="full r"><img src="images/hold-door-active.jpg" alt="3D-printed HOLD prototype clamped on a door, arm deployed against the floor"></div>
-</section>
-
-<section>
-  <div class="sec-h">
-    <div class="label">How it works</div>
-    <h2 class="r">A snap-lock for position. A spring for grip.</h2>
-    <p class="r">The snap-lock sets the arm in a defined position. The spring-loaded arm transfers force downward into the floor, and friction does the rest. The housing geometry routes the load from the door through the structural body and the clamp interface, so the door itself never carries anything it was not built for.</p>
+    <h2 class="r">How it works</h2>
+    <p class="r">The arm clamps onto the edge of the door. A snap-lock holds it in place and a spring presses the arm down into the floor, and from there it's just friction. The load goes from the door out through the clamp and into the housing, so the door isn't carrying anything and I didn't have to drill it.</p>
   </div>
   <div class="grid2">
     <div class="tile r"><img src="images/hold-render-spring.jpg" alt="Render of HOLD showing the spring and snap-lock arm"></div>
@@ -137,55 +126,39 @@ section{padding:clamp(48px,8vh,90px) 0}
 
 <section>
   <div class="sec-h">
-    <div class="label">In motion</div>
-    <h2 class="r">One hand. Snap down, lift off.</h2>
-    <p class="r">This is the 3D-printed prototype working on a real door. Snap the arm down and the door stays where you left it. Lift the arm and walk through.</p>
-  </div>
-  <div class="full r"><video autoplay muted loop playsinline preload="metadata"><source src="videos/hold-demo.mp4" type="video/mp4"></video></div>
-</section>
-
-<section>
-  <div class="sec-h">
-    <div class="label">Process</div>
-    <h2 class="r">Three concepts went in. One came out.</h2>
-    <p class="r">I developed three mechanical concepts and scored them against each other before committing to a force logic. The winner combined the snap-lock with the spring arm. From there the complete assembly was modelled in CAD to check alignment, tolerance stacking and load paths, then refined over iterations to cut mechanical play without losing the compact proportions. The prototype was printed, clamped onto a door, and tested.</p>
+    <h2 class="r">Getting there</h2>
+    <p class="r">I made three mechanical concepts and compared them before I picked one. The one I went with combines the snap-lock and the spring arm.</p>
+    <p class="r">What took the longest was getting it compact and durable at the same time, because those two fight each other. A small housing means thin sections and short levers, and that's where things break or start to wobble. So most of the three weeks went into remodelling the assembly to get the play out without making it bigger.</p>
+    <p class="r">Then I printed it and tried it on a door.</p>
   </div>
   <div class="grid3">
     <div class="tile r"><img src="images/hold-proto-1.jpg" alt="3D-printed HOLD prototype showing spring and arm"></div>
     <div class="tile r"><img src="images/hold-proto-2.jpg" alt="3D-printed HOLD prototype, side view of housing and arm"></div>
     <div class="tile r"><img src="images/hold-door-locked.jpg" alt="HOLD prototype clamped on a door edge with the arm locked up"></div>
   </div>
+  <div class="full r" style="margin-top:clamp(10px,1.2vw,16px)"><video autoplay muted loop playsinline preload="metadata"><source src="videos/hold-demo.mp4" type="video/mp4"></video></div>
 </section>
 
-<section class="data">
-  <div class="label" style="margin-bottom:2rem">The numbers</div>
-  <div class="row">
-    <div class="stat r"><b>3</b><span>weeks from first sketch to a working prototype on a door.</span></div>
-    <div class="stat r"><b>3</b><span>mechanical concepts evaluated before committing to one force logic.</span></div>
-    <div class="stat r"><b>0</b><span>holes in the door. The clamp mounts without tools and comes off clean.</span></div>
+<section>
+  <div class="sec-h">
+    <h2 class="r">What I'd change</h2>
+    <p class="r">I'd make it in steel or brass. The printed one works fine, but you can tell it's a prototype, and that's the material more than the design. Metal would also let me go thinner, which helps with the size.</p>
+    <p class="r">If I took it further I'd start with fatigue testing on the spring and the rotating parts. Friction holding is sensitive. Spring force, the floor, wear, all of it matters, and that's probably where it would fail first.</p>
   </div>
 </section>
 
-<section class="princ">
-  <div class="label">What I took from it</div>
-  <ol>
-    <li class="r"><span class="n">01</span>In a compact mechanism, tolerances are the design. Small geometric deviations show up as play immediately.</li>
-    <li class="r"><span class="n">02</span>Friction is a system, not a number. Spring force, floor material and wear all get a vote.</li>
-    <li class="r"><span class="n">03</span>A prototype on a real door answers questions a CAD model can only guess at.</li>
-  </ol>
-</section>
-
-<section class="refl">
-  <div class="label" style="margin-bottom:1.5rem">Reflection</div>
-  <p class="r">HOLD sharpened how I think about force in small mechanisms. <span>Getting the snap-lock and the spring arm to share one load path took precise tolerance control. Every deviation showed up as play or misalignment.</span></p>
-  <p class="r">Friction-based holding is sensitive by nature. <span>If I took HOLD to production, I would start with fatigue testing of the spring and refining the rotating interfaces, because long-term durability lives exactly there.</span></p>
+<section>
+  <div class="sec-h">
+    <h2 class="r">Still in use</h2>
+    <p class="r">It's been sitting on a door at home since I printed it.</p>
+  </div>
+  <div class="full r"><img src="images/hold-door-active.jpg" alt="3D-printed HOLD prototype on a door at home, arm down against the floor"></div>
 </section>
 
 <div class="next">
   <span class="label">Next</span>
-  <a href="kiaro.html">Kiaro →</a>
+  <a href="ron.html">RØN →</a>
 </div>
-
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll('.r').forEach(el=>io.observe(el));
